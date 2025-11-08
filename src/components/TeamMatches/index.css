@@ -1,0 +1,27 @@
+.team-matches-section {
+  height: 100vh;
+  background-color: #ffffff;
+  padding: 25px;
+  overflow: auto;
+}
+
+.team-banner-image {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.team-matches-section-1 {
+  display: flex;
+  flex-direction: column;
+}
+
+.loader-spin {
+  text-align: center;
+}
+
+.match-card-section {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  padding-left: 0px;
+}

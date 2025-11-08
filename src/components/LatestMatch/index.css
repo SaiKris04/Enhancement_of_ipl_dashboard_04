@@ -1,0 +1,69 @@
+.latest-matches-heading {
+  font-family: 'Bree Serif';
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.latest-matches-container {
+  padding: 25px;
+  display: flex;
+  background-color: #0f172a;
+  border-radius: 15px;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.left-side-details {
+  font-family: 'Bree Serif';
+  font-weight: 500;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.competing-heading {
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.date {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.result {
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.competing-image {
+  height: 100px;
+  width: 120px;
+}
+
+.right-side-details {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Bree Serif';
+  font-weight: 500;
+  color: #ffffff;
+  align-items: flex-end;
+}
+
+.right-side-headings {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.right-side-answers {
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.man-of-the-match {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
